@@ -1,0 +1,55 @@
+# 🔐 Environment variables
+.env
+.env.*
+*.env
+
+# 🐍 Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 📦 Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# 🧪 Testing & coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# 🧾 Logs
+*.log
+
+# 📁 IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🖥️ OS files
+.DS_Store
+Thumbs.db
+
+# 📦 Build / distribution
+build/
+dist/
+*.egg-info/
+
+# 🔒 Secrets & keys
+*.pem
+*.key
+
+# 🧠 Model files (if using AI locally)
+*.bin
+*.pt
+*.pth
+
+# 📂 Database files (optional)
+*.sqlite3
+*.db
+
+# 🚀 FastAPI specific (optional)
+*.sqlite
